@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these research materials or documentation in your study, please cite the associated article as below."
+title: "Patient- and Care-Related Factors Associated with Central Line-Associated Bloodstream Infection in Adult Intensive Care Units: A Retrospective Matched Case-Control Study at a Tertiary Referral Center"
+type: dataset
+authors:
+  - family-names: Homayoun
+    given-names: Bahar
+    orcid: ""
+  - family-names: Zand
+    given-names: Farid
+  - family-names: Asmarian
+    given-names: Naeimehossadat
+  - family-names: Rosenthal
+    given-names: Victor Daniel
+  - family-names: Abrishamifar
+    given-names: Kimia
+  - family-names: Rostam Niakan Kalhori
+    given-names: Sharareh
+    affiliation: "Department of Health Information Management & Medical Informatics, School of Allied Medical Sciences, Tehran University of Medical Sciences, Tehran, Iran"
+  - family-names: Shafiee
+    given-names: Elham
+  - family-names: Banifatemi
+    given-names: Mahsa
+version: 1.0.0
+date-released: "2025-01-01"
+license: MIT
+keywords:
+  - "Central Line-Associated Bloodstream Infection"
+  - "CLABSI"
+  - "Intensive Care Units"
+  - "Catheter-Related Infections"
+  - "Cross Infection"
+  - "Risk Factors"
+  - "Logistic Models"
+  - "Matched Case-Control"
+  - "Microbiology"
+repository-code: "https://github.com/BaharHomayoun/CLABSI-Risk-Factors-ICU"
